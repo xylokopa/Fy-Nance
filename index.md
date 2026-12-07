@@ -38,8 +38,8 @@ Auszug der berechneten Statistiken aus dem Projekt:
 ### Python-Programme zur PDF
 * **[Kepler-Runge-Kutta Demo mit Grafik](Dolia_RK4_01.py):** Python-Code von der Fass-Regel zu RK4
 * **[Kepler-Runge-Kutta RK4-Fehler-Test](Dolia_RK4_02.py):** Python-Code Einfluss der Schrittweite
-----------------------------------------------------------------------------------------------
-* Ab hier Ideen-Schnipsel zum WS26 ...*
+
+
 <div align="center">
   <img src="https://github.com/xylokopa/Fy-Nance/blob/main/albatros-a-bec-jaune.PNG?raw=true" alt="Titelbild" width="100%">
 </div>
