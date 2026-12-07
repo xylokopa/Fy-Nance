@@ -29,7 +29,7 @@ Auszug der berechneten Statistiken aus dem Projekt:
 ![Statistische Auswertung](PNG/STATISTICS.PNG)
 
 ----------------------------------------------------------------------------------------------
-* Ab hier Ideen-Schnipsel zum WS26 ...*
+* Ab hier Projekte im WS26 ...*
 <div align="center">
   <img src="https://github.com/xylokopa/Fy-Nance/blob/main/Kepler-Runge-Kutta.PNG?raw=true" alt="Titelbild" width="100%">
 </div>
@@ -38,6 +38,17 @@ Auszug der berechneten Statistiken aus dem Projekt:
 ### Python-Programme zur PDF
 * **[Kepler-Runge-Kutta Demo mit Grafik](Dolia_RK4_01.py):** Python-Code von der Fass-Regel zu RK4
 * **[Kepler-Runge-Kutta RK4-Fehler-Test](Dolia_RK4_02.py):** Python-Code Einfluss der Schrittweite
+----------------------------------------------------------------------------------------------
+* Ab hier Ideen-Schnipsel zum WS26 ...*
+<div align="center">
+  <img src="https://github.com/xylokopa/Fy-Nance/blob/main/albatros-a-bec-jaune.PNG?raw=true" alt="Titelbild" width="100%">
+</div>
+### Numerische Optimierung
+* 📄 [From 2D Airplane ODE via IPOPT-Solver to Dynamic Soaring (PDF)](NOC_Ex.5-2_2Dglider.pdf)
+### Python-Programme zur PDF
+* **[2D Airplane ODE with Terminal constraints](2dim-glider_EX5-2d_terminal.py):** Airplane ODE & IPOPT optimize gliding
+* **[2D Airplane ODE with Path constraints](2dim-glider_EX5-2d_path.py):** Airplane ODE & IPOPT optimize landing
+* **[2D Airplane ODE with Periodicity constraints](2dim-DynaSoar_CycleN190.py):** Airplane ODE & IPOPT optimize dynasoaring
 
 ----------------------------------------------------------------------------------------------
 ## 🚏 Die Albatros-Flight-Map
@@ -73,7 +84,7 @@ Auszug der berechneten Statistiken aus dem Projekt:
 ### 🎮 Interaktiver Flugdaten-Auswertungstests zum Üben 
 Hier kannst du die Flugdaten der darunter verlinkten videos in den Diagrammen mit der Maus abfahren. 
 
-<iframe src="Auswertung01.html" width="100%" height="800px" style="border: 1px solid #ccc; border-radius: 8px"></iframe>
+<iframe src="Auswertung01.html" width="100%" height="700px" style="border: 1px solid #ccc; border-radius: 8px"></iframe>
 
 <div align="center">
   <img src="https://github.com/xylokopa/Fy-Nance/blob/main/Authon_01.PNG?raw=true" alt="Titelbild" width="100%">
@@ -81,7 +92,7 @@ Hier kannst du die Flugdaten der darunter verlinkten videos in den Diagrammen mi
 
 <center><iframe width="900" height="675" src="https://www.youtube-nocookie.com/embed/23Xh0o5LPak" allow="autoplay"></iframe></center>
 
-<iframe src="Auswertung02.html" width="100%" height="800px" style="border: 1px solid #ccc; border-radius: 8px"></iframe>
+<iframe src="Auswertung02.html" width="100%" height="700px" style="border: 1px solid #ccc; border-radius: 8px"></iframe>
 
 <center><iframe width="900" height="675" src="https://www.youtube-nocookie.com/embed/OXInR2Cl6a0" allow="autoplay"></iframe></center>
 
