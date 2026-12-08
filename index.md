@@ -1,35 +1,23 @@
 [← Zurück zur Hauptseite](/)
 
 # 📈 Xylokopa's Github 
-Willkommen auf Xylokopa's Github-Website. Hier werden UNI-Projekte  
-Revue passiert, anstatt auf meiner Festplatte zu verstauben.
----
-## 🚀 Projekt 1: Fy-Nance (Juli 2026)
-Dieses Projekt entstand als Kurs-Projekt im Sommersemester 2026. Es kombiniert 
-Kurs-Diagramme mit Daten-Tests am Beispiel von Tickern wie z.B APPLE (`AAPL`).
+## 🚀 Projekt 1: Fy-Nance (Mai-Jul.26)
 <div align="center">
   <img src="https://github.com/xylokopa/Fy-Nance/blob/main/PNG/figur0-3.PNG?raw=true" alt="Titelbild" width="100%">
 </div>
-### Kernkomponenten & Programme
 * **[Hauptprogramm Börsen-Oszillograph](PY/BOszi_Projekt.py):** Python-Code zur Analyses von Live-Tickern.
 * **[Interaktives Jupyter Notebook](IPYNB/Oszi_03n_290626.ipynb):** Einbettung als Notebook.
 * **[Streamlit Web-App](fy_nance_app.streamlit.app.py):** Code der interaktiven Live-App.
-
-### 🎮 Interaktive Live-App (Direkt ausprobieren)
-Online live zu bedienen. Nutze die Regler auf der linken Seite, um Zeiträume und das Moving-Average-Fenster anzupassen:
-
+## 🚀 Projekt 2: Interaktive Live-App (Direkt ausprobieren)
+Regler auf der linken Seite, um Zeiträume und das Moving-Average-Fenster anzupassen:
 <iframe src="https://fy-nance-app.streamlit.app?embed=true" width="100%" height="700px" style="border: 1px solid #ccc; border-radius: 8px"></iframe>
-
 ### Dokumentation & Analysen
 * 📄 [Python-Script-Dokumentation (PDF)](PDF/BOszi_03.pdf)
 * 📊 [PCA-Ressourcen & Theorie zur Hauptkomponentenanalyse (PDF)](PDF/PCA-Data-ressources.pdf)
-
-### Visueller Eindruck
 Auszug der berechneten Statistiken aus dem Projekt:
 ![Statistische Auswertung](PNG/STATISTICS.PNG)
-
 ----------------------------------------------------------------------------------------------
-* Ab hier Projekte im WS26 ...*
+## 🚀 Projekt 3: Numerik (Okt.26)
 <div align="center">
   <img src="https://github.com/xylokopa/Fy-Nance/blob/main/Kepler-Runge-Kutta.PNG?raw=true" alt="Titelbild" width="100%">
 </div>
@@ -38,8 +26,7 @@ Auszug der berechneten Statistiken aus dem Projekt:
 ### Python-Programme zur PDF
 * **[Kepler-Runge-Kutta Demo mit Grafik](Dolia_RK4_01.py):** Python-Code von der Fass-Regel zu RK4
 * **[Kepler-Runge-Kutta RK4-Fehler-Test](Dolia_RK4_02.py):** Python-Code Einfluss der Schrittweite
-
-
+## 🚀 Projekt 4: Numerische Optimierung (Nov.26)
 <div align="center">
   <img src="https://github.com/xylokopa/Fy-Nance/blob/main/albatros-a-bec-jaune.PNG?raw=true" alt="Titelbild" width="100%">
 </div>
@@ -51,11 +38,7 @@ Auszug der berechneten Statistiken aus dem Projekt:
 * **[2D Airplane ODE with Periodicity constraints](2dim-DynaSoar_CycleN190.py):** Airplane ODE & IPOPT optimize dynasoaring
 
 ----------------------------------------------------------------------------------------------
-## 🚏 Die Albatros-Flight-Map
-
-"Flugplan"-skizze und geschätzte Projektphasen
-
-* **Zeitraum:** Nov/Dez 2026
+## 🚀 Projekt 5: Flugauswertung mit Leaflet (Jan.26)
 
 ### Phase 1: Flugdaten ausbauen
 * **Status:** Vorbereitet (GPX-Rohdaten aus St-Auban/Hangwindsegeln Authon/Auribeau aus den Jahren 2012 und 2015).
