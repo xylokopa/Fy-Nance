@@ -32,7 +32,7 @@ B = ca.jacobian(x_next, u)
 my_glider_ode = ca.Function('integrate_airplane_ode',
       [x, u]    , [x_next, A, B],       # input
       ['x', 'u'], ['x_next', 'A', 'B']) # output
-N = 475                                 # or 100,190,380,570,950
+N = 125                                 # or 100,190,380,475,570,950
 U = ca.SX.sym('U', N)
 x_curr = ca.DM([0.0, Hini, Vini, 0.0])  # Init: vx = Vini m/s Alt = Hini
 # Forward rollout over N steps (collecting path constraints)
