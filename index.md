@@ -19,7 +19,6 @@ Auszug der berechneten Statistiken aus dem Projekt:
 <div align="center">
   <img src="https://github.com/xylokopa/Fy-Nance/blob/main/Kepler-Runge-Kutta.PNG?raw=true" alt="Titelbild" width="100%">
 </div>
-### Numerik 
 * 📄 [Keplersche Fassregel und Runge-Kutta (PDF)](Kepler-Runge-Kutta.pdf)
 ### Python-Programme zur PDF
 * **[Kepler-Runge-Kutta Demo mit Grafik](Dolia_RK4_01.py):** Python-Code von der Fass-Regel zu RK4
@@ -28,7 +27,6 @@ Auszug der berechneten Statistiken aus dem Projekt:
 <div align="center">
   <img src="https://github.com/xylokopa/Fy-Nance/blob/main/albatros-a-bec-jaune.PNG?raw=true" alt="Titelbild" width="100%">
 </div>
-### Numerische Optimierung
 * 📄 [From 2D Airplane ODE via IPOPT-Solver to Dynamic Soaring (PDF)](NOC_Ex.5-2_2Dglider.pdf)
 ### Python-Programme zur PDF
 * **[2D Airplane ODE with Terminal constraints](2dim-glider_EX5-2d_terminal.py):** Airplane ODE & IPOPT optimize gliding
