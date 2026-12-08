@@ -34,7 +34,7 @@ Auszug der berechneten Statistiken aus dem Projekt:
 * **[2D Airplane ODE with Periodicity constraints](2dim-DynaSoar_CycleN190.py):** Airplane ODE & IPOPT optimize dynasoaring
 
 ----------------------------------------------------------------------------------------------
-## 🚀 Projekt 5: Flugauswertung mit Leaflet (Jan.26)
+## 🚀 Projekt 5: Flugauswertung mit Leaflet (Jan.27)
 
 ### Phase 1: Flugdaten ausbauen
 * **Status:** Vorbereitet (GPX-Rohdaten aus St-Auban/Hangwindsegeln Authon/Auribeau aus den Jahren 2012 und 2015).
