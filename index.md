@@ -6,6 +6,7 @@
 * **[Hauptprogramm Börsen-Oszillograph](PY/BOszi_Projekt.py):** Python-Code zur Analyses von Live-Tickern.
 * **[Interaktives Jupyter Notebook](IPYNB/Oszi_03n_290626.ipynb):** Einbettung als Notebook.
 * **[Streamlit Web-App](fy_nance_app.streamlit.app.py):** Code der interaktiven Live-App.
+
 ## 🚀 Projekt 2: Interaktive Live-App (Direkt ausprobieren)
 Regler auf der linken Seite, um Zeiträume und das Moving-Average-Fenster anzupassen:
 <iframe src="https://fy-nance-app.streamlit.app?embed=true" width="100%" height="700px" style="border: 1px solid #ccc; border-radius: 8px"></iframe>
@@ -15,6 +16,7 @@ Regler auf der linken Seite, um Zeiträume und das Moving-Average-Fenster anzupa
 Auszug der berechneten Statistiken aus dem Projekt:
 ![Statistische Auswertung](PNG/STATISTICS.PNG)
 ----------------------------------------------------------------------------------------------
+
 ## 🚀 Projekt 3: Numerik (Okt.26)
 <div align="center">
   <img src="https://github.com/xylokopa/Fy-Nance/blob/main/Kepler-Runge-Kutta.PNG?raw=true" alt="Titelbild" width="100%">
@@ -23,7 +25,8 @@ Auszug der berechneten Statistiken aus dem Projekt:
 ### Python-Programme zur PDF
 * **[Kepler-Runge-Kutta Demo mit Grafik](Dolia_RK4_01.py):** Python-Code von der Fass-Regel zu RK4
 * **[Kepler-Runge-Kutta RK4-Fehler-Test](Dolia_RK4_02.py):** Python-Code Einfluss der Schrittweite
-## 🚀 Projekt 4: Numerische Optimierung (Nov.26)
+
+## 🚀 Projekt 4: der numerische Albatross (Nov.26)
 <div align="center">
   <img src="https://github.com/xylokopa/Fy-Nance/blob/main/albatros-a-bec-jaune.PNG?raw=true" alt="Titelbild" width="100%">
 </div>
@@ -33,8 +36,17 @@ Auszug der berechneten Statistiken aus dem Projekt:
 * **[2D Airplane ODE with Path constraints](2dim-glider_EX5-2d_path.py):** Airplane ODE & IPOPT optimize landing
 * **[2D Airplane ODE with Periodicity constraints](2dim-DynaSoar_CycleN190.py):** Airplane ODE & IPOPT optimize dynasoaring
 
+## 🚀 Projekt 5: vom 2D-Albatross zum 3D-Lilienthal(Dez.26)
+<div align="center">
+  <img src="https://github.com/xylokopa/Fy-Nance/blob/main/Lilienthal_in_flight.PNG?raw=true" alt="Titelbild" width="100%">
+</div>
+* 📄 [From 2D-Albatross to 3D-Lilienthal (PDF)](Lilienthal.pdf)
+### Python-Programme zur PDF
+* **[2D Glider ODE with Periodicity constraints](Lilienthal_04c_SSRK4-myglider_ode.py):** 2D my_glider_ode
+* **[3D Glider ODE with Periodicity constraints](Lilienthal_3D_myglider_ode.py):** 3D my_glider_ode
+
 ----------------------------------------------------------------------------------------------
-## 🚀 Projekt 5: Flugauswertung mit Leaflet (Jan.27)
+## 🚀 Projekt 6: Flugauswertung mit Leaflet (Jan.27)
 
 ### Phase 1: Flugdaten ausbauen
 * **Status:** Vorbereitet (GPX-Rohdaten aus St-Auban/Hangwindsegeln Authon/Auribeau aus den Jahren 2012 und 2015).
@@ -77,5 +89,5 @@ Hier kannst du die Flugdaten der darunter verlinkten videos in den Diagrammen mi
 
 # 📈 Xylokopa's Github 
 [← Zurück zur Hauptseite](/)
----index_Fy_08-12-26.md...*
+---index_Fy_14-12-26.md...*
 
