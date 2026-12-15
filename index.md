@@ -1,3 +1,10 @@
+---
+---
+<style>
+  .markdown-body > h1:first-child {
+    display: none;
+  }
+</style>
 [← Zurück zur Hauptseite](/)
 ## 🚀 Projekt 1: Fy-Nance (Mai-Jul.26)
 <div align="center">
