@@ -43,7 +43,7 @@ Auszug der berechneten Statistiken aus dem Projekt:
 * **[2D Airplane ODE with Path constraints](2dim-glider_EX5-2d_path.py):** Airplane ODE & IPOPT optimize landing
 * **[2D Airplane ODE with Periodicity constraints](2dim-DynaSoar_CycleN190.py):** Airplane ODE & IPOPT optimize dynasoaring
 
-## 🚀 Projekt 5: vom 2D-Albatross zum 3D-Lilienthal(Dez.26)
+## 🚀 Projekt 5: vom 2D-Albatross zum 3D-Lilienthal (Dez.26)
 <div align="center">
   <img src="https://github.com/xylokopa/Fy-Nance/blob/main/Lilienthal_in_flight.PNG?raw=true" alt="Titelbild" width="100%">
 </div>
