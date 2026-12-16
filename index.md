@@ -10,7 +10,7 @@
 <div align="center">
   <img src="https://github.com/xylokopa/Fy-Nance/blob/main/figur0-3.PNG?raw=true" alt="Titelbild" width="100%">
 </div>
-* **[Hauptprogramm Börsen-Oszillograph](PY/BOszi_Projekt.py):** Python-Code zur Analyses von Live-Tickern.
+* **[Hauptprogramm Börsen-Oszillograph](PY/BOszi_Projekt.py):** Python-Code zur Analyse von Live-Tickern.
 * **[Interaktives Jupyter Notebook](IPYNB/Oszi_03n_290626.ipynb):** Einbettung als Notebook.
 * **[Streamlit Web-App](fy_nance_app.streamlit.app.py):** Code der interaktiven Live-App.
 
